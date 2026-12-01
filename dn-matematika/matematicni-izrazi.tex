@@ -108,9 +108,8 @@ Izračunaj limito
 \item
 Za dani zaporedji preveri, ali sta konvergentni.
 % Pomagajte si s spodnjima delno pripravljenima matematičnima izrazoma:
-\[a_n = \underbrace{\sqrt{2+\sqrt{2+\dots+\sqrt{2}}}}_{n\text{korenov}}\qquad
-b_n = \underbrace{\sin(\sin(\dots(\sin 1)\dots))}_{n\text{sinusov}}\]
-?? presledki!!!
+\[a_n = \underbrace{\sqrt{2+\sqrt{2+\dots+\sqrt{2}}}}_{n~\text{korenov}}\qquad
+b_n = \underbrace{\sin(\sin(\dots(\sin 1)\dots))}_{n~\text{sinusov}}\]
 % Zaviti oklepaj pod izrazom naredi ukaz underbrace: \underbrace{izraz}_{napis}.
 % Besedilo v napisu napišite z ukazom text, presledek pred njim pa z znakom ~.
 \end{enumerate}
@@ -125,9 +124,13 @@ sta pravokotna in imata dolžino 1. Določi kot med vektorjema \(\vec{a}\) in \(
 
 \item
 Izračunaj
-?? uporabi matrike okolje pmatrix
-% 1 2 3 4 5 6
-% 4 5 2 6 3 1
+% permutacijska grupa matrike okolje pmatrix
+\(
+{\begin{pmatrix}
+    1 & 2 & 3 & 4 & 5 & 6 \\
+    4 & 5 & 2 & 6 & 3 & 1 \\
+\end{pmatrix}}^{-2000}
+\)
 \end{enumerate}
 
 \section*{Velika determinanta}
@@ -136,34 +139,42 @@ Izračunaj naslednjo determinanto \(2n \times 2n\), ki ima na neoznačenih mesti
 % Prazna mesta v determinanti dobite tako, da med znakoma & ne napišete ničesar.
 % Pike naredijo ukazi cdots (vodoravne), vdots (navpične) in ddots (poševne).
 ??
-% 1  1
-% 2  2
-%
-% n-1  n-1
-% 1  2  n-1  n  n+1  n+2  2n
-% n+1  n+1
-% n+2  n+2
-%
-% 2n  2n
 
+\[\begin{vmatrix}
+     1 & 1 & & & 1 & & & & & \\
+     & 2 & & & 2 & & & & & \\
+     & & \ddots & & \vdots  & & & & & \\
+     & & & n-1 & n-1  & & & & & \\
+     1 & 2 & \cdots & n-1 & n & n+1 & n+2 & \cdots & 2n & \\
+     & & & & n+1 & n+1 & & & & \\
+     & & & & n+2 & & n+2 & & & \\
+     & & & & \vdots & & & \ddots & & \\
+     & & & & 2n & & & & 2n & \\
+\end{vmatrix}
+\]
 \section*{Grupe}
 
 Naj bo
 % Definiciji množic G in H sta v rešitvi poravnani pri enačaju, z okoljem align*.
 % Zavita oklepaja napišete kot \{ in \}, presledek za podpičjem pa z ukazom \;
-??
+\begin{align*}
+&G= \{z \in \mathbb{C};\; z = 2^k (cos(m \pi \sqrt{2})+ i\sin(m \pi \sqrt{2}),k,k \in \mathbb{Z}) \}\\
+&H= \{(x,y) \in \mathbb{R}^2; x, y \in \mathbb{Z}\}
+\end{align*}
 \begin{enumerate}
 \item
-Pokaži, da je \(G\) podgrupa v grupi ??
+Pokaži, da je \(G\) podgrupa v grupi \((C\setminus \{0\}, \cdot)\)
 neničelnih kompleksnih števil za običajno množenje.
 
 \item
-Pokaži, da je \(H\) podgrupa v aditivni grupi ??
+Pokaži, da je \(H\) podgrupa v aditivni grupi \((\mathbb{R}^2, +)\)
 ravninskih vektorjev za običajno seštevanje po komponentah.
 
 \item
 Pokaži, da je preslikava \(f:H\to G\), podana s pravilom
-??
+\[
+(x,y) \mapsto 2^x (cos(y \pi \sqrt{2})+ i \sin(y \pi \sqrt{2}))
+\]
 izomorfizem grup \(G\) in \(H\).
 \end{enumerate}
 
